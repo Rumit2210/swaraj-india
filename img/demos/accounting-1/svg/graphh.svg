@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 576 360" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <g id="figure_1">
+        <g id="axes_1">
+            <g id="patch_3">
+                <rect x="78.228" y="91.756" width="43.871" height="213.235" style="fill:rgb(247,197,159);fill-rule:nonzero;"/>
+            </g>
+            <g id="patch_4">
+                <rect x="203.575" y="116.843" width="43.871" height="188.149" style="fill:rgb(247,197,159);fill-rule:nonzero;"/>
+            </g>
+            <g id="patch_5">
+                <rect x="328.921" y="104.299" width="43.871" height="200.692" style="fill:rgb(247,197,159);fill-rule:nonzero;"/>
+            </g>
+            <g id="patch_6" transform="matrix(1,0,0,1.15473,0,-47.1901)">
+                <rect x="454.268" y="109.317" width="43.871" height="195.674" style="fill:rgb(247,197,159);fill-rule:nonzero;"/>
+            </g>
+            <g id="patch_7">
+                <rect x="122.099" y="66.67" width="43.871" height="238.321" style="fill:rgb(236,107,29);fill-rule:nonzero;"/>
+            </g>
+            <g id="patch_8">
+                <rect x="247.446" y="79.213" width="43.871" height="225.778" style="fill:rgb(236,107,29);fill-rule:nonzero;"/>
+            </g>
+            <g id="patch_9">
+                <rect x="372.793" y="59.144" width="43.871" height="245.847" style="fill:rgb(236,107,29);fill-rule:nonzero;"/>
+            </g>
+            <g id="patch_10" transform="matrix(1,0,0,1.06621,0,-20.1927)">
+                <rect x="498.139" y="74.196" width="43.871" height="230.796" style="fill:rgb(236,107,29);fill-rule:nonzero;"/>
+            </g>
+            <g id="matplotlib.axis_2">
+                <g id="ytick_1">
+                    <g id="line2d_9">
+                        <path d="M55.039,304.991L565.2,304.991" style="fill:none;fill-rule:nonzero;stroke:rgb(176,176,176);stroke-opacity:0.7;stroke-width:0.6px;stroke-dasharray:2.22,0.96;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,55.0386,304.991)">
+                        <g id="line2d_10">
+                            <g>
+                                <path id="m52a01a2976" d="M0,0L3.5,0" style="fill:none;fill-rule:nonzero;stroke:rgb(26,26,26);stroke-width:0.8px;"/>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g id="ytick_2">
+                    <g id="line2d_11">
+                        <path d="M55.039,254.818L565.2,254.818" style="fill:none;fill-rule:nonzero;stroke:rgb(176,176,176);stroke-opacity:0.7;stroke-width:0.6px;stroke-dasharray:2.22,0.96;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,55.0386,254.818)">
+                        <g id="line2d_12">
+                            <g>
+                                <path id="m52a01a29761" serif:id="m52a01a2976" d="M0,0L3.5,0" style="fill:none;fill-rule:nonzero;stroke:rgb(26,26,26);stroke-width:0.8px;"/>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g id="ytick_3">
+                    <g id="line2d_13">
+                        <path d="M55.039,204.645L565.2,204.645" style="fill:none;fill-rule:nonzero;stroke:rgb(176,176,176);stroke-opacity:0.7;stroke-width:0.6px;stroke-dasharray:2.22,0.96;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,55.0386,204.645)">
+                        <g id="line2d_14">
+                            <g>
+                                <path id="m52a01a29762" serif:id="m52a01a2976" d="M0,0L3.5,0" style="fill:none;fill-rule:nonzero;stroke:rgb(26,26,26);stroke-width:0.8px;"/>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g id="ytick_4">
+                    <g id="line2d_15">
+                        <path d="M55.039,154.472L565.2,154.472" style="fill:none;fill-rule:nonzero;stroke:rgb(176,176,176);stroke-opacity:0.7;stroke-width:0.6px;stroke-dasharray:2.22,0.96;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,55.0386,154.472)">
+                        <g id="line2d_16">
+                            <g>
+                                <path id="m52a01a29763" serif:id="m52a01a2976" d="M0,0L3.5,0" style="fill:none;fill-rule:nonzero;stroke:rgb(26,26,26);stroke-width:0.8px;"/>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g id="ytick_5">
+                    <g id="line2d_17">
+                        <path d="M55.039,104.299L565.2,104.299" style="fill:none;fill-rule:nonzero;stroke:rgb(176,176,176);stroke-opacity:0.7;stroke-width:0.6px;stroke-dasharray:2.22,0.96;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,55.0386,104.299)">
+                        <g id="line2d_18">
+                            <g>
+                                <path id="m52a01a29764" serif:id="m52a01a2976" d="M0,0L3.5,0" style="fill:none;fill-rule:nonzero;stroke:rgb(26,26,26);stroke-width:0.8px;"/>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g id="ytick_6">
+                    <g id="line2d_19">
+                        <path d="M55.039,54.126L565.2,54.126" style="fill:none;fill-rule:nonzero;stroke:rgb(176,176,176);stroke-opacity:0.7;stroke-width:0.6px;stroke-dasharray:2.22,0.96;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,55.0386,54.1265)">
+                        <g id="line2d_20">
+                            <g>
+                                <path id="m52a01a29765" serif:id="m52a01a2976" d="M0,0L3.5,0" style="fill:none;fill-rule:nonzero;stroke:rgb(26,26,26);stroke-width:0.8px;"/>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+            <g id="patch_11">
+                <path d="M55.039,304.991L55.039,29.04" style="fill:none;fill-rule:nonzero;stroke:rgb(26,26,26);stroke-width:1px;stroke-linecap:square;"/>
+            </g>
+            <g id="patch_12">
+                <path d="M55.039,304.991L565.2,304.991" style="fill:none;fill-rule:nonzero;stroke:rgb(26,26,26);stroke-width:1px;stroke-linecap:square;"/>
+            </g>
+            <g id="text_12">
+            </g>
+            <g id="legend_1" transform="matrix(1,0,0,1,-316.388,291.606)">
+                <g id="patch_14" transform="matrix(1,0,0,1,44.1379,8.50433)">
+                    <rect x="482.347" y="38.638" width="20" height="7" style="fill:rgb(247,197,159);fill-rule:nonzero;"/>
+                </g>
+                <g id="patch_15" transform="matrix(1,0,0,1,108.603,-6.17379)">
+                    <rect x="482.347" y="53.317" width="20" height="7" style="fill:rgb(236,107,29);fill-rule:nonzero;"/>
+                </g>
+                <g id="text_14">
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,18.2503,7.76306)">
+            <text x="11.54px" y="54.196px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:12px;">100</text>
+            <text x="11.54px" y="102.196px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:12px;">80</text>
+            <text x="11.54px" y="150.196px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:12px;">60</text>
+            <text x="11.54px" y="198.196px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:12px;">40</text>
+            <text x="11.54px" y="246.196px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:12px;">20</text>
+            <text x="11.54px" y="294.196px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:12px;">0</text>
+        </g>
+        <g transform="matrix(1,0,0,1,15.3484,-0.394688)">
+            <text x="69.005px" y="318.769px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:8px;">On-<tspan x="83.973px " y="318.769px ">T</tspan>ime Deliv<tspan x="126.725px 131.621px 135.021px " y="318.769px 318.769px 318.769px ">ery</tspan></text>
+        </g>
+        <g transform="matrix(-6.13833e-05,-1.30533,1.30533,-6.13833e-05,-404.12,317.78)">
+            <text x="69.005px" y="318.769px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:8px;">Perf<tspan x="85.621px " y="318.769px ">o</tspan>rmanc<tspan x="117.117px " y="318.769px ">e</tspan> (%<tspan x="133.445px " y="318.769px ">)</tspan></text>
+        </g>
+        <g transform="matrix(1,0,0,1,165.748,25.9344)">
+            <text x="69.005px" y="318.769px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:8px;">Planned</text>
+        </g>
+        <g transform="matrix(1,0,0,1,227.672,25.9344)">
+            <text x="69.005px" y="318.769px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:8px;">Achie<tspan x="91.829px 96.181px " y="318.769px 318.769px ">ve</tspan>d</text>
+        </g>
+        <g transform="matrix(1,0,0,1,138.389,-0.394688)">
+            <text x="69.005px" y="318.769px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:8px;">Budget Adher<tspan x="126.613px " y="318.769px ">e</tspan>nce</text>
+        </g>
+        <g transform="matrix(1.84942,0,0,1.84942,81.6287,-555.544)">
+            <text x="69.005px" y="318.769px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:8px;">P<tspan x="74.629px " y="318.769px ">r</tspan>oject Deliv<tspan x="120.469px 125.365px 128.765px " y="318.769px 318.769px 318.769px ">ery</tspan> Insights</text>
+        </g>
+        <g transform="matrix(1,0,0,1,264.038,-0.394688)">
+            <text x="69.005px" y="318.769px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:8px;">Safet<tspan x="89.645px " y="318.769px ">y</tspan> C<tspan x="101.877px " y="318.769px ">o</tspan>mpliance</text>
+        </g>
+        <g transform="matrix(1,0,0,1,391.292,-0.394688)">
+            <text x="69.005px" y="318.769px" style="font-family:'Montserrat-Medium', 'Montserrat';font-weight:500;font-size:8px;">Client Satisfaction</text>
+        </g>
+    </g>
+</svg>
